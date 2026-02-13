@@ -475,12 +475,7 @@ footer {
   }
 }
 
-      body {
-            font-family: sans-serif;
-            display: flex;
-            justify-content: center;
-            padding: 20px;
-        }
+      
         .box {
             display: flex;
             width: 800px;
